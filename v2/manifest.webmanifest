@@ -1,6 +1,6 @@
 {
-  "name": "내 주변 가게 · 몇 시까지?",
-  "short_name": "내 주변",
+  "name": "뭐할래?",
+  "short_name": "뭐할래?",
   "description": "내 주변 가게가 무엇을 하는 곳인지, 몇 시까지 하는지 알려 주는 앱",
   "lang": "ko",
   "start_url": "./",
